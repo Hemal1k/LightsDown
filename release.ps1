@@ -16,7 +16,7 @@ npm run package
 if ($LASTEXITCODE) { throw 'The zip could not be made.' }
 
 $version = (Get-Content manifest.json -Raw | ConvertFrom-Json).version
-$zip = Join-Path $root "release/lightsdown-$version.zip"
+$zip = Join-Path $root "build/release/lightsdown-$version.zip"
 if (-not (Test-Path $zip)) { throw "$zip was not made." }
 $dist = Join-Path $root 'build/dist'
 New-Item -ItemType Directory -Force $dist | Out-Null

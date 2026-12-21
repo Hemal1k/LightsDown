@@ -1,5 +1,5 @@
 /**
- * Zabalí dist/ do release/lightsdown-<verze>.zip (verze z dist/manifest.json).
+ * Zabalí dist/ do build/release/lightsdown-<verze>.zip (verze z dist/manifest.json).
  * Vlastní ZIP zapisovač (deflate přes node:zlib) → žádná další závislost, funguje na všech OS.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { verifyDist } from './verify-dist.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const DIST = join(ROOT, 'dist');
-const RELEASE = join(ROOT, 'release');
+const RELEASE = join(ROOT, 'build', 'release');
 
 function listFiles(dir) {
   return readdirSync(dir)

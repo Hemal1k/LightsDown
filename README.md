@@ -50,6 +50,7 @@ and reload YouTube.
 
 No analytics, no telemetry, no remote code. Lights Down asks only for `storage` and for
 `returnyoutubedislikeapi.com` (the dislike counts); it runs only on `youtube.com` and `youtube-nocookie.com`.
+The full [privacy policy](PRIVACY.md) is in its own file.
 
 - **Dislike count:** to get a number, Return YouTube Dislike receives the ID of the video and your IP address. Turn the module off if you don't want that.
 - **Skip sponsors:** the browser asks for access to `sponsor.ajay.app` only when you turn it on. Only the first 4 characters of a SHA-256 hash of the video ID are sent, so the server does not learn exactly which video you watch.

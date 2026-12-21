@@ -1,5 +1,5 @@
 /**
- * End-to-end test HeMiTube v Brave (nebo jiném Chromiu) na živém YouTube.
+ * End-to-end test Lights Down v Brave (nebo jiném Chromiu) na živém YouTube.
  *
  * - Spustí prohlížeč s DOČASNÝM profilem (tvůj profil zůstane nedotčený) a načte dist/
  *   přes CDP Extensions.loadUnpacked (vyžaduje --enable-unsafe-extension-debugging + pipe).
@@ -323,7 +323,7 @@ try {
         codecsHidden: document.querySelector('[data-sub=codecs]').hidden, qualityHidden: document.querySelector('[data-sub=quality]').hidden,
         speedHidden: document.querySelector('#playback-speed').hidden, tiles: document.querySelectorAll('.tile').length,
         qualityOptions: [...document.querySelectorAll('#quality-preferred option')].map((o) => o.textContent).slice(0, 2) })`);
-      assert(ui.title === 'HeMiTube', `název: ${ui.title}`);
+      assert(ui.title === 'Lights Down', `název: ${ui.title}`);
       assert(ui.button.includes('Pokročilá nastavení') && !ui.oldLink, `tlačítko: ${ui.button}, starý odkaz: ${ui.oldLink}`);
       assert(ui.fpsOptions === 2, `voleb FPS: ${ui.fpsOptions}`);
       assert(!ui.qualityHidden && ui.codecsHidden && ui.speedHidden, 'rychlé volby se nezobrazují podle stavu modulů');

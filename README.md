@@ -37,14 +37,14 @@ and less clutter – Shorts hidden if you like. For Chrome, Edge, Brave, Opera, 
 
 HeMiTube is not in the Chrome Web Store (yet), so the browser loads it as an unpacked extension:
 
-1. Download **HeMiTube.zip** from the [latest release](https://github.com/Hemal1k/HeMiTube/releases/latest) and unpack it into a new, empty folder that stays (or let [HeMi Launcher](https://github.com/Hemal1k/HeMiLauncher) do it – it also keeps it up to date).
+1. Download **HeMiTube.zip** from the [latest release](https://github.com/Hemal1k/HeMiTube/releases/latest) and unpack it into a new, empty folder that stays.
    To check the download (optional), run `Get-FileHash HeMiTube.zip` in PowerShell – the hash must match the one in
    SHA256SUMS.txt of the same release.
 2. Open the extensions page of your browser: `chrome://extensions`, `edge://extensions`, `brave://extensions`, `opera://extensions` or `vivaldi://extensions`.
 3. Turn on **Developer mode** (in Edge the switch is in the left pane, in Opera top right), click **Load unpacked** and choose the folder.
 
 After an update, delete the old files in the folder, unpack the new zip there, then click ⟳ at HeMiTube on the extensions page
-and reload YouTube (HeMi Launcher does all of this except ⟳ for you).
+and reload YouTube.
 
 ## Privacy
 

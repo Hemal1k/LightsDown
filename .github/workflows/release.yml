@@ -35,7 +35,7 @@ jobs:
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: HeMiTube
+          name: LightsDown
           path: build/dist/*
 
       - name: Attach to the release
@@ -44,4 +44,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name }}
-        run: gh release upload "$env:TAG" build/dist/HeMiTube.zip build/dist/SHA256SUMS.txt --clobber --repo "${{ github.repository }}"
+        run: gh release upload "$env:TAG" build/dist/LightsDown.zip build/dist/SHA256SUMS.txt --clobber --repo "${{ github.repository }}"

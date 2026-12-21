@@ -1,5 +1,5 @@
 /**
- * Zabalí dist/ do release/hemitube-<verze>.zip (verze z dist/manifest.json).
+ * Zabalí dist/ do release/lightsdown-<verze>.zip (verze z dist/manifest.json).
  * Vlastní ZIP zapisovač (deflate přes node:zlib) → žádná další závislost, funguje na všech OS.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -89,6 +89,6 @@ if (problems.length > 0) {
 const { version } = JSON.parse(readFileSync(join(DIST, 'manifest.json'), 'utf8'));
 const entries = listFiles(DIST).map((path) => ({ name: relative(DIST, path).split(sep).join('/'), data: readFileSync(path) }));
 mkdirSync(RELEASE, { recursive: true });
-const target = join(RELEASE, `hemitube-${version}.zip`);
+const target = join(RELEASE, `lightsdown-${version}.zip`);
 writeFileSync(target, createZip(entries));
 console.log(`${relative(ROOT, target)} (${entries.length} souborů, ${(statSync(target).size / 1024).toFixed(1)} kB)`);

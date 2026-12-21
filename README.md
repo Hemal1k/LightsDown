@@ -1,4 +1,4 @@
-# HeMiTube
+# Lights Down
 
 A browser extension for a calmer, cleaner YouTube: a real theater mode, the dislike count back, the video quality you want
 and less clutter – Shorts hidden if you like. For Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers
@@ -7,7 +7,7 @@ and less clutter – Shorts hidden if you like. For Chrome, Edge, Brave, Opera, 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/popup-dark.png">
-  <img src="screenshots/popup-light.png" alt="The HeMiTube popup" width="340">
+  <img src="screenshots/popup-light.png" alt="The Lights Down popup" width="340">
 </picture>
 </p>
 
@@ -30,31 +30,31 @@ and less clutter – Shorts hidden if you like. For Chrome, Edge, Brave, Opera, 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/settings-dark.png">
-  <img src="screenshots/settings-light.png" alt="The HeMiTube settings" width="640">
+  <img src="screenshots/settings-light.png" alt="The Lights Down settings" width="640">
 </picture>
 
 ## Install
 
-HeMiTube is not in the Chrome Web Store (yet), so the browser loads it as an unpacked extension:
+Lights Down is not in the Chrome Web Store (yet), so the browser loads it as an unpacked extension:
 
-1. Download **HeMiTube.zip** from the [latest release](https://github.com/Hemal1k/HeMiTube/releases/latest) and unpack it into a new, empty folder that stays.
-   To check the download (optional), run `Get-FileHash HeMiTube.zip` in PowerShell – the hash must match the one in
+1. Download **LightsDown.zip** from the [latest release](https://github.com/Hemal1k/LightsDown/releases/latest) and unpack it into a new, empty folder that stays.
+   To check the download (optional), run `Get-FileHash LightsDown.zip` in PowerShell – the hash must match the one in
    SHA256SUMS.txt of the same release.
 2. Open the extensions page of your browser: `chrome://extensions`, `edge://extensions`, `brave://extensions`, `opera://extensions` or `vivaldi://extensions`.
 3. Turn on **Developer mode** (in Edge the switch is in the left pane, in Opera top right), click **Load unpacked** and choose the folder.
 
-After an update, delete the old files in the folder, unpack the new zip there, then click ⟳ at HeMiTube on the extensions page
+After an update, delete the old files in the folder, unpack the new zip there, then click ⟳ at Lights Down on the extensions page
 and reload YouTube.
 
 ## Privacy
 
-No analytics, no telemetry, no remote code. HeMiTube asks only for `storage` and for
+No analytics, no telemetry, no remote code. Lights Down asks only for `storage` and for
 `returnyoutubedislikeapi.com` (the dislike counts); it runs only on `youtube.com` and `youtube-nocookie.com`.
 
 - **Dislike count:** to get a number, Return YouTube Dislike receives the ID of the video and your IP address. Turn the module off if you don't want that.
 - **Skip sponsors:** the browser asks for access to `sponsor.ajay.app` only when you turn it on. Only the first 4 characters of a SHA-256 hash of the video ID are sent, so the server does not learn exactly which video you watch.
 - The settings are saved in your browser's sync storage and can be exported and imported as JSON.
-- Like most extensions that change a page, HeMiTube leaves traces YouTube can see: `ytk-*` attributes on the page
+- Like most extensions that change a page, Lights Down leaves traces YouTube can see: `ytk-*` attributes on the page
   and the codec settings in YouTube's `localStorage` (`ytk-codecs`). No personal data is in them.
 
 ## Known limits
@@ -78,7 +78,7 @@ npm run watch      # build on every change
 npm test           # unit tests (node --test)
 npm run lint       # ESLint
 npm run e2e        # end-to-end test in Brave on live YouTube, with a temporary profile (BROWSER_PATH for another browser)
-npm run package    # release/hemitube-<version>.zip
+npm run package    # release/lightsdown-<version>.zip
 npm run icons      # the icons
 npm run screenshots  # the pictures of this README
 ```
@@ -93,7 +93,7 @@ npm run screenshots  # the pictures of this README
 | `_locales/` | English and Czech texts. |
 | `tests/` | Unit tests and the end-to-end test (`tests/e2e`, Chrome DevTools Protocol). |
 
-A release (`release.ps1`, run by the GitHub workflow) attaches HeMiTube.zip and its SHA-256 checksum.
+A release (`release.ps1`, run by the GitHub workflow) attaches LightsDown.zip and its SHA-256 checksum.
 
 ## Credits
 

@@ -23,7 +23,7 @@ chrome.runtime.onInstalled.addListener(async (details) => {
     const stored = await chrome.storage.sync.get(SETTINGS_KEY);
     await chrome.storage.sync.set({ [SETTINGS_KEY]: migrate(stored[SETTINGS_KEY]) });
   } catch (error) {
-    console.warn('HeMiTube: nastavení se při instalaci nepodařilo zapsat', error);
+    console.warn('Lights Down: nastavení se při instalaci nepodařilo zapsat', error);
   }
   // Jen při první instalaci: ukázat, že dislajky načítá třetí strana, a nabídnout vypnutí.
   if (isFirstInstall(details)) {
@@ -50,7 +50,7 @@ chrome.commands.onCommand.addListener((command, tab) => {
   chrome.tabs.sendMessage(tab.id, { type: 'ytk:command', command }, { frameId: 0 }).catch(() => {});
 });
 
-const logPruneError = (error) => console.debug('HeMiTube: prune', error);
+const logPruneError = (error) => console.debug('Lights Down: prune', error);
 
 async function sha256Prefix(text) {
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));

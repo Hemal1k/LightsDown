@@ -16,7 +16,7 @@ const BROWSER =
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 mkdirSync(OUT, { recursive: true });
-const profile = mkdtempSync(join(tmpdir(), 'hemitube-shots-'));
+const profile = mkdtempSync(join(tmpdir(), 'lightsdown-shots-'));
 const { child, cdp } = launch(BROWSER, [
   `--user-data-dir=${profile}`,
   '--enable-unsafe-extension-debugging',

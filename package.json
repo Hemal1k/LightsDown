@@ -15,6 +15,7 @@
     "package": "node scripts/package.mjs",
     "crx": "node scripts/crx.mjs",
     "screenshots": "node scripts/screenshots.mjs",
+    "local": "node scripts/local-copy.mjs",
     "verify": "node scripts/verify-dist.mjs",
     "e2e": "node tests/e2e/brave.e2e.mjs"
   },

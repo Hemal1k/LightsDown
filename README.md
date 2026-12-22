@@ -35,7 +35,11 @@ and less clutter – Shorts hidden if you like. For Chrome, Edge, Brave, Opera, 
 
 ## Install
 
-Lights Down is not in the Chrome Web Store (yet), so the browser loads it as an unpacked extension:
+**[Lights Down in the Chrome Web Store](https://chromewebstore.google.com/detail/lights-down/hjjlahdidpmeicpkmjppapjjfdohdadd)** – click
+**Add to Chrome**. It works the same in Brave, Opera and Vivaldi; in Edge first turn on **Allow extensions from other stores**.
+Updates come by themselves.
+
+### Without the store
 
 1. Download **LightsDown.zip** from the [latest release](https://github.com/Hemal1k/LightsDown/releases/latest) and unpack it into a new, empty folder that stays.
    To check the download (optional), run `Get-FileHash LightsDown.zip` in PowerShell – the hash must match the one in
@@ -44,7 +48,7 @@ Lights Down is not in the Chrome Web Store (yet), so the browser loads it as an 
 3. Turn on **Developer mode** (in Edge the switch is in the left pane, in Opera top right), click **Load unpacked** and choose the folder.
 
 After an update, delete the old files in the folder, unpack the new zip there, then click ⟳ at Lights Down on the extensions page
-and reload YouTube.
+and reload YouTube. Moving to the store version: export the settings first (settings → Settings backup), then import them there.
 
 ## Privacy
 

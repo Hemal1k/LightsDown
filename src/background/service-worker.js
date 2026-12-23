@@ -25,7 +25,7 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   } catch (error) {
     console.warn('Lights Down: nastavení se při instalaci nepodařilo zapsat', error);
   }
-  // Jen při první instalaci: ukázat, že dislajky načítá třetí strana, a nabídnout vypnutí.
+  // Jen při první instalaci: ukázat, že disliky načítá třetí strana, a nabídnout vypnutí.
   if (isFirstInstall(details)) {
     chrome.tabs.create({ url: chrome.runtime.getURL(WELCOME_PATH) }).catch(() => {});
   }

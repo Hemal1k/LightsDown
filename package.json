@@ -1,6 +1,6 @@
 {
   "name": "lightsdown",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "description": "A Chromium extension for YouTube: full-window theater mode, dislike counts, automatic quality, codec selection, SponsorBlock and hidden Shorts.",
   "type": "module",

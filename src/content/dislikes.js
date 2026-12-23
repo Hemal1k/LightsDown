@@ -1,5 +1,5 @@
 /**
- * Modul 2: zobrazení počtu dislajků (jen čtení z Return YouTube Dislike API přes service worker).
+ * Modul 2: zobrazení počtu disliků (jen čtení z Return YouTube Dislike API přes service worker).
  * Postup převzatý z RYD: text se vloží do tlačítka „Nelíbí se mi“ a tlačítko se přepne
  * z varianty „jen ikona“ na „ikona + text“, aby vypadalo jako tlačítko „Líbí se mi“.
  */

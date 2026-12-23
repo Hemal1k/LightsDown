@@ -1,5 +1,5 @@
 /**
- * Uvítání po první instalaci: otevře se stránka nastavení s oznámením, že počty dislajků načítá
+ * Uvítání po první instalaci: otevře se stránka nastavení s oznámením, že počty disliků načítá
  * služba Return YouTube Dislike (dostane ID videa, server vidí IP adresu), a s možností modul vypnout.
  * Aktualizace doplňku ani prohlížeče nic neotevírají a nic nevypínají.
  */

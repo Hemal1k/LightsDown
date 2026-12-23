@@ -3,7 +3,7 @@
  *
  * Když YouTube změní web a něco přestane fungovat, oprav to tady.
  * Každá položka je pole alternativ; použije se první, která na stránce existuje.
- * Původ: poznatky z RYD (dislajky), avi12/youtube-auto-hd (menu, režim kina)
+ * Původ: poznatky z RYD (disliky), avi12/youtube-auto-hd (menu, režim kina)
  * a Better YouTube Theatre Mode (kontejner přehrávače). Položky označené [P]
  * jsou předpoklady ověřené jen ručně v prohlížeči.
  */
